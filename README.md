@@ -110,4 +110,4 @@ v2下载地址：[https://github.com/2dust/v2rayN/releases](https://github.com/2
 
 了解更多关于 vpn配置/代理IP设置等，如 安卓手机、苹果手机、v2rayN 等操作，可以看下面这篇文档：
 
-[https://ipdaili147.github.io/proxy-docs/#/】](https://ipdaili147.github.io/proxy-docs/#/】)
+[https://ipdaili147.github.io/proxy-docs/#/](https://ipdaili147.github.io/proxy-docs/#/)
