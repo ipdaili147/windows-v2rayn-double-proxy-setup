@@ -33,7 +33,7 @@ v2下载地址：[https://github.com/2dust/v2rayN/releases](https://github.com/2
 </p>
 
 <p align="center">
-  <img src="/assets-2/图片8.png" alt="更新分组里的订阅数据" width="80%">
+  <img src="/assets-2/图片9.png" alt="更新分组里的订阅数据" width="80%">
 </p>
 
 ### 2.4 导入自己购买的ip
@@ -43,17 +43,17 @@ v2下载地址：[https://github.com/2dust/v2rayN/releases](https://github.com/2
 很多ip商直接给出的格式是XXX.XXX.XX.XXX:XXXX:XXXXXXXX:XXXXXXXXXXX很多小伙伴就不知道那部分信息是该填写哪里了最简单的就是按照冒拆分，第一个冒号前为主机，第二个冒号前为端口第三个冒号前为主机，剩下的就是密码了。备注可以按照自己习惯的方式命名就可以。最后在点击确认添加
 
 <p align="center">
-  <img src="/assets-2/图片9.png" alt="点击配置项" width="80%">
+  <img src="/assets-2/图片10.png" alt="点击配置项" width="80%">
 </p>
 
 <p align="center">
-  <img src="/assets-2/图片10.png" alt="输入相关信息" width="80%">
+  <img src="/assets-2/图片11.png" alt="输入相关信息" width="80%">
 </p>
 
 #### 2.4.2 下拉栏拉到最下面就可以看到自己添加的信息了
 
 <p align="center">
-  <img src="/assets-2/图片11.png" alt="查看输入的相关信息" width="80%">
+  <img src="/assets-2/图片12.png" alt="查看输入的相关信息" width="80%">
 </p>
 
 ### 2.5 添加链式分组
@@ -61,19 +61,19 @@ v2下载地址：[https://github.com/2dust/v2rayN/releases](https://github.com/2
 #### 2.5.1 点击订阅分组选择里面的订阅分组设置
 
 <p align="center">
-  <img src="/assets-2/图片12.png" alt="点击订阅分组选择里面的订阅分组设置" width="80%">
+  <img src="/assets-2/图片13.png" alt="点击订阅分组选择里面的订阅分组设置" width="80%">
 </p>
 
 #### 2.5.2 添加新的订阅分组选择链式代理的前置和落地节点（别名也可以自己取哦）确认即可
 
 <p align="center">
-  <img src="/assets-2/图片13.png" alt="选择链式代理的前置和落地节点" width="80%">
+  <img src="/assets-2/图片14.png" alt="选择链式代理的前置和落地节点" width="80%">
 </p>
 
 这时候分组就创建好了可以看到分组里面多了一个
 
 <p align="center">
-  <img src="/assets-2/图片14.png" alt="链式代理" width="80%">
+  <img src="/assets-2/图片15.png" alt="链式代理" width="80%">
 </p>
 
 ### 2.6 把自己的落地节点复制粘贴到链式分组中并启用
@@ -81,19 +81,19 @@ v2下载地址：[https://github.com/2dust/v2rayN/releases](https://github.com/2
 #### 2.6.1 选中落地节点并ctrl+c复制，显示复制成功即完成
 
 <p align="center">
-  <img src="/assets-2/图片15.png" alt="选中落地节点并ctrl+c复制，显示复制成功即完成" width="80%">
+  <img src="/assets-2/图片16.png" alt="选中落地节点并ctrl+c复制，显示复制成功即完成" width="80%">
 </p>
 
 #### 2.6.2 选择自己创建的订阅分组ctrl+v粘贴到分组内
 
 <p align="center">
-  <img src="/assets-2/图片16.png" alt="选择自己创建的订阅分组ctrl+v粘贴到分组内" width="80%">
+  <img src="/assets-2/图片17.png" alt="选择自己创建的订阅分组ctrl+v粘贴到分组内" width="80%">
 </p>
 
 #### 2.6.3 选中自己的落地节点按enter键启用
 
 <p align="center">
-  <img src="/assets-2/图片17.png" alt="选中自己的落地节点按enter键启用" width="80%">
+  <img src="/assets-2/图片18.png" alt="选中自己的落地节点按enter键启用" width="80%">
 </p>
 
 ### 2.7. 验证自己的ip是否是购买的ip
@@ -101,7 +101,7 @@ v2下载地址：[https://github.com/2dust/v2rayN/releases](https://github.com/2
 建议ip查询网站：[www.todetect.cn/ip/](www.todetect.cn)
 
 <p align="center">
-  <img src="/assets-2/图片18.png" alt="验证自己的ip是否是购买的ip" width="80%">
+  <img src="/assets-2/图片19.png" alt="验证自己的ip是否是购买的ip" width="80%">
 </p>
 
 至此v2rayN的教程就结束了
